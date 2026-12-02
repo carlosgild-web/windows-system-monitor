@@ -226,6 +226,8 @@ A standalone AIOps project in my portfolio. Also: the Hilda & Luna series, AI to
 3. [hl-create-design](https://github.com/carlosgild-web/hl-create-design): KiCad projects with the company title block; the AI guides, the code decides
 4. [hl-bead-studio](https://github.com/carlosgild-web/hl-bead-studio): glass beads and charms from a sentence to CAD, drawing and render
 
+And [pcb-datasheet-carryover](https://github.com/carlosgild-web/pcb-datasheet-carryover): PCB data sheets carried into a new Excel template version by field meaning (PowerShell + WPF).
+
 Changes: [CHANGELOG.md](CHANGELOG.md).
 
 ## License
